@@ -1,9 +1,9 @@
 {
   "\u0000plugin-vue:export-helper": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "\u0000rolldown/runtime.js": [
-    "/assets/NotFound-Dw-ArKws.js",
+    "/assets/NotFound-B16l9Q2D.js",
     "/assets/NotFound-BfT5WoGL.css"
   ],
   "\u0000vite/modulepreload-polyfill.js": [
@@ -22,7 +22,7 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "../../../../../images/home/server-analysis.svg": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "../../../../../images/icons/discord-mark-white.svg": [
@@ -54,26 +54,26 @@
     "/assets/LMU-CRm0ur1G.js"
   ],
   "../../../../../images/partners/CISPA.svg": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "../../../../../images/partners/DKFZ.webp": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "../../../../../images/partners/EKUT.webp": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "../../../../../images/partners/IKIM.webp": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "../../../../../images/partners/LMU.webp": [
     "/assets/LMU-CRm0ur1G.js"
   ],
   "../../../../../images/partners/TMF.webp": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "../../../../../images/partners/TUM.svg": [
@@ -89,25 +89,25 @@
     "/assets/LMU-CRm0ur1G.js"
   ],
   "../../../../../images/partners/UKK.webp": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "../../../../../images/partners/UKL.webp": [
     "/assets/LMU-CRm0ur1G.js"
   ],
   "../../../../../images/partners/UKSH.webp": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "../../../../../images/partners/UKT.webp": [
     "/assets/LMU-CRm0ur1G.js"
   ],
   "../../../../../images/partners/UKU.svg": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "../../../../../images/partners/UMM.svg": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "index.html": [
@@ -116,10 +116,10 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "node_modules/@ebec/core/dist/index.mjs": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/@ilingo/vue/dist/index.mjs": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/@unhead/vue/dist/client.mjs": [
     "/assets/en-flag-efvNEZ5Y.svg",
@@ -132,10 +132,10 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "node_modules/@vue/reactivity/dist/reactivity.esm-bundler.js": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/@vue/runtime-dom/dist/runtime-dom.esm-bundler.js": [
     "/assets/en-flag-efvNEZ5Y.svg",
@@ -143,22 +143,22 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "node_modules/@vue/shared/dist/shared.esm-bundler.js": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/@vueuse/core/dist/index.js": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/@vueuse/shared/dist/index.js": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/ilingo/dist/index.mjs": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/marked/lib/marked.esm.js": [
     "/assets/marked.esm-BapWnB3h.js"
   ],
   "node_modules/pathtrace/dist/index.mjs": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/reka-ui/dist/ConfigProvider/ConfigProvider.js": [
     "/assets/en-flag-efvNEZ5Y.svg",
@@ -170,8 +170,13 @@
     "/assets/de-flag-BUl1H-71.svg",
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
+  "node_modules/reka-ui/dist/shared/translations.js": [
+    "/assets/en-flag-efvNEZ5Y.svg",
+    "/assets/de-flag-BUl1H-71.svg",
+    "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
+  ],
   "node_modules/smob/dist/index.mjs": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "node_modules/unhead/dist/client.mjs": [
     "/assets/en-flag-efvNEZ5Y.svg",
@@ -218,7 +223,17 @@
     "/assets/de-flag-BUl1H-71.svg",
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
-  "node_modules/vue-router/dist/devtools-RytpElE1.js": [
+  "node_modules/vue-router/dist/RouterLink-TyasWdjU.js": [
+    "/assets/en-flag-efvNEZ5Y.svg",
+    "/assets/de-flag-BUl1H-71.svg",
+    "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
+  ],
+  "node_modules/vue-router/dist/RouterView-CtWCmpOu.js": [
+    "/assets/en-flag-efvNEZ5Y.svg",
+    "/assets/de-flag-BUl1H-71.svg",
+    "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
+  ],
+  "node_modules/vue-router/dist/devtools-BMoSDrUg.js": [
     "/assets/en-flag-efvNEZ5Y.svg",
     "/assets/de-flag-BUl1H-71.svg",
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
@@ -228,7 +243,12 @@
     "/assets/de-flag-BUl1H-71.svg",
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
-  "node_modules/vue-router/dist/useApi-SF8tY_yo.js": [
+  "node_modules/vue-router/dist/injectionSymbols-CGHHjbrE.js": [
+    "/assets/en-flag-efvNEZ5Y.svg",
+    "/assets/de-flag-BUl1H-71.svg",
+    "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
+  ],
+  "node_modules/vue-router/dist/useApi-A8c8Zi5P.js": [
     "/assets/en-flag-efvNEZ5Y.svg",
     "/assets/de-flag-BUl1H-71.svg",
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
@@ -329,27 +349,27 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "src/components/PageHeader.vue": [
-    "/assets/PageHeader-Ds9iXnqD.js",
+    "/assets/PageHeader-BopgB3XH.js",
     "/assets/PageHeader-ClpHikyY.css"
   ],
   "src/components/PageHeader.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/PageHeader-Ds9iXnqD.js",
+    "/assets/PageHeader-BopgB3XH.js",
     "/assets/PageHeader-ClpHikyY.css"
   ],
   "src/components/PageHeader.vue?vue&type=style&index=0&scoped=673b39ea&lang.css": [
-    "/assets/PageHeader-Ds9iXnqD.js",
+    "/assets/PageHeader-BopgB3XH.js",
     "/assets/PageHeader-ClpHikyY.css"
   ],
   "src/components/PartnerMap.vue": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "src/components/PartnerMap.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "src/components/PartnerMap.vue?vue&type=style&index=0&scoped=96b65d00&lang.css": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "src/components/RekaFooter.vue": [
@@ -398,119 +418,119 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "src/components/home/CapabilitiesSection.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/CapabilitiesSection.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/CapabilitiesSection.vue?vue&type=style&index=0&scoped=e3c44d1e&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/FaqSection.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/FaqSection.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/FaqSection.vue?vue&type=style&index=0&scoped=8a480f3b&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/HeroSection.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/HeroSection.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/HeroSection.vue?vue&type=style&index=0&scoped=3a9f1b59&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/HowItWorksSection.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/HowItWorksSection.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/HowItWorksSection.vue?vue&type=style&index=0&scoped=9237dd06&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/IntroductionSection.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/IntroductionSection.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/IntroductionSection.vue?vue&type=style&index=0&scoped=4f183dec&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/LatestNewsSection.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/LatestNewsSection.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/LatestNewsSection.vue?vue&type=style&index=0&scoped=ac45533a&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/MissionSection.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/MissionSection.vue?vue&type=style&index=0&scoped=97e89eae&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/PartnersSection.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/PartnersSection.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/PartnersSection.vue?vue&type=style&index=0&scoped=f234f7df&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/ProjectFacts.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/ProjectFacts.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/ProjectFacts.vue?vue&type=style&index=0&scoped=1a43e65a&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/VisionSection.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/VisionSection.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/home/VisionSection.vue?vue&type=style&index=0&scoped=92abf9cd&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/shared/AppIcon.vue": [
@@ -524,15 +544,15 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "src/components/shared/ImageLightbox.vue": [
-    "/assets/News-B1NizmNv.js",
+    "/assets/News-C_tlyqp3.js",
     "/assets/News-DNFdIgjD.css"
   ],
   "src/components/shared/ImageLightbox.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/News-B1NizmNv.js",
+    "/assets/News-C_tlyqp3.js",
     "/assets/News-DNFdIgjD.css"
   ],
   "src/components/shared/ImageLightbox.vue?vue&type=style&index=0&scoped=ad886817&lang.css": [
-    "/assets/News-B1NizmNv.js",
+    "/assets/News-C_tlyqp3.js",
     "/assets/News-DNFdIgjD.css"
   ],
   "src/components/shared/JsonLd.ts": [
@@ -541,35 +561,35 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "src/components/shared/LastUpdated.vue": [
-    "/assets/LastUpdated-xY0J48Nw.js",
+    "/assets/LastUpdated-BJ5rfua3.js",
     "/assets/LastUpdated-DYGXfCQu.css"
   ],
   "src/components/shared/LastUpdated.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/LastUpdated-xY0J48Nw.js",
+    "/assets/LastUpdated-BJ5rfua3.js",
     "/assets/LastUpdated-DYGXfCQu.css"
   ],
   "src/components/shared/LastUpdated.vue?vue&type=style&index=0&scoped=d83fd223&lang.css": [
-    "/assets/LastUpdated-xY0J48Nw.js",
+    "/assets/LastUpdated-BJ5rfua3.js",
     "/assets/LastUpdated-DYGXfCQu.css"
   ],
   "src/components/shared/LinkText.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/shared/LinkText.vue?vue&type=script&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/shared/LocalizedLink.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/shared/LocalizedLink.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/shared/LocalizedLink.vue?vue&type=style&index=0&scoped=fe09f202&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/components/shared/ScrollRestorer.vue": [
@@ -592,11 +612,11 @@
     "/assets/thumbnail-DfvYgXE8.js"
   ],
   "src/data/privacy/privacy.de.md?raw": [
-    "/assets/Privacy-BqcrP6br.js",
+    "/assets/Privacy-BK_k0zfw.js",
     "/assets/Privacy-BNsDi-w4.css"
   ],
   "src/data/privacy/privacy.en.md?raw": [
-    "/assets/Privacy-BqcrP6br.js",
+    "/assets/Privacy-BK_k0zfw.js",
     "/assets/Privacy-BNsDi-w4.css"
   ],
   "src/data/references/index.ts": [
@@ -610,13 +630,13 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "src/i18n/index.ts": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "src/i18n/locales/de.ts": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "src/i18n/locales/en.ts": [
-    "/assets/_plugin-vue_export-helper-CTgYRb-v.js"
+    "/assets/_plugin-vue_export-helper-D5KOZ6Nv.js"
   ],
   "src/main.ts": [
     "/assets/en-flag-efvNEZ5Y.svg",
@@ -649,142 +669,142 @@
     "/assets/HelveticaNeueRoman-AxTiJMN_.woff2"
   ],
   "src/utils/darkMode.ts": [
-    "/assets/Flame-CZkdi7Ou.js",
+    "/assets/Flame-BHrYn9jV.js",
     "/assets/Flame-CEBC_6Gv.css"
   ],
   "src/utils/thumbnail.ts": [
     "/assets/thumbnail-DfvYgXE8.js"
   ],
   "src/views/FederatedAnalysis.vue": [
-    "/assets/FederatedAnalysis-oXNrfzws.js",
+    "/assets/FederatedAnalysis-BKhjaeJu.js",
     "/assets/FederatedAnalysis-NrHw9noq.css"
   ],
   "src/views/FederatedAnalysis.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/FederatedAnalysis-oXNrfzws.js",
+    "/assets/FederatedAnalysis-BKhjaeJu.js",
     "/assets/FederatedAnalysis-NrHw9noq.css"
   ],
   "src/views/FederatedAnalysis.vue?vue&type=style&index=0&scoped=c21e5e1c&lang.css": [
-    "/assets/FederatedAnalysis-oXNrfzws.js",
+    "/assets/FederatedAnalysis-BKhjaeJu.js",
     "/assets/FederatedAnalysis-NrHw9noq.css"
   ],
   "src/views/Flame.vue": [
-    "/assets/Flame-CZkdi7Ou.js",
+    "/assets/Flame-BHrYn9jV.js",
     "/assets/Flame-CEBC_6Gv.css"
   ],
   "src/views/Flame.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Flame-CZkdi7Ou.js",
+    "/assets/Flame-BHrYn9jV.js",
     "/assets/Flame-CEBC_6Gv.css"
   ],
   "src/views/Flame.vue?vue&type=style&index=0&scoped=46ab6fde&lang.css": [
-    "/assets/Flame-CZkdi7Ou.js",
+    "/assets/Flame-BHrYn9jV.js",
     "/assets/Flame-CEBC_6Gv.css"
   ],
   "src/views/Home.vue": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/views/Home.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/views/Home.vue?vue&type=style&index=0&scoped=bdec8d03&lang.css": [
-    "/assets/Home-DgjFMtex.js",
+    "/assets/Home-D5y66cx_.js",
     "/assets/Home-CrMT4iCS.css"
   ],
   "src/views/Imprint.vue": [
-    "/assets/Imprint-YkfMQwyv.js",
+    "/assets/Imprint-Biut51h5.js",
     "/assets/Imprint-BFXjs1Ev.css"
   ],
   "src/views/Imprint.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Imprint-YkfMQwyv.js",
+    "/assets/Imprint-Biut51h5.js",
     "/assets/Imprint-BFXjs1Ev.css"
   ],
   "src/views/Imprint.vue?vue&type=style&index=0&scoped=5a9b60e3&lang.css": [
-    "/assets/Imprint-YkfMQwyv.js",
+    "/assets/Imprint-Biut51h5.js",
     "/assets/Imprint-BFXjs1Ev.css"
   ],
   "src/views/News.vue": [
-    "/assets/News-B1NizmNv.js",
+    "/assets/News-C_tlyqp3.js",
     "/assets/News-DNFdIgjD.css"
   ],
   "src/views/News.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/News-B1NizmNv.js",
+    "/assets/News-C_tlyqp3.js",
     "/assets/News-DNFdIgjD.css"
   ],
   "src/views/News.vue?vue&type=style&index=0&scoped=098ccb12&lang.css": [
-    "/assets/News-B1NizmNv.js",
+    "/assets/News-C_tlyqp3.js",
     "/assets/News-DNFdIgjD.css"
   ],
   "src/views/NotFound.vue": [
-    "/assets/NotFound-Dw-ArKws.js",
+    "/assets/NotFound-B16l9Q2D.js",
     "/assets/NotFound-BfT5WoGL.css"
   ],
   "src/views/NotFound.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/NotFound-Dw-ArKws.js",
+    "/assets/NotFound-B16l9Q2D.js",
     "/assets/NotFound-BfT5WoGL.css"
   ],
   "src/views/NotFound.vue?vue&type=style&index=0&scoped=e4f73105&lang.css": [
-    "/assets/NotFound-Dw-ArKws.js",
+    "/assets/NotFound-B16l9Q2D.js",
     "/assets/NotFound-BfT5WoGL.css"
   ],
   "src/views/Partners.vue": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "src/views/Partners.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "src/views/Partners.vue?vue&type=style&index=0&scoped=0019ce86&lang.css": [
-    "/assets/Partners-yysR1gNw.js",
+    "/assets/Partners-CJPjAtaA.js",
     "/assets/Partners-Bl03Jj2U.css"
   ],
   "src/views/Privacy.vue": [
-    "/assets/Privacy-BqcrP6br.js",
+    "/assets/Privacy-BK_k0zfw.js",
     "/assets/Privacy-BNsDi-w4.css"
   ],
   "src/views/Privacy.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Privacy-BqcrP6br.js",
+    "/assets/Privacy-BK_k0zfw.js",
     "/assets/Privacy-BNsDi-w4.css"
   ],
   "src/views/Privacy.vue?vue&type=style&index=0&scoped=25916e69&lang.css": [
-    "/assets/Privacy-BqcrP6br.js",
+    "/assets/Privacy-BK_k0zfw.js",
     "/assets/Privacy-BNsDi-w4.css"
   ],
   "src/views/Publications.vue": [
-    "/assets/Publications-DpCtU3mv.js",
+    "/assets/Publications-MyUvt1c5.js",
     "/assets/Publications-B_ApfSM3.css"
   ],
   "src/views/Publications.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Publications-DpCtU3mv.js",
+    "/assets/Publications-MyUvt1c5.js",
     "/assets/Publications-B_ApfSM3.css"
   ],
   "src/views/Publications.vue?vue&type=style&index=0&scoped=af53da03&lang.css": [
-    "/assets/Publications-DpCtU3mv.js",
+    "/assets/Publications-MyUvt1c5.js",
     "/assets/Publications-B_ApfSM3.css"
   ],
   "src/views/ReferenceProject.vue": [
-    "/assets/ReferenceProject-CExn7nTh.js",
+    "/assets/ReferenceProject-CjQ04DaZ.js",
     "/assets/ReferenceProject-xjh-qHX5.css"
   ],
   "src/views/ReferenceProject.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/ReferenceProject-CExn7nTh.js",
+    "/assets/ReferenceProject-CjQ04DaZ.js",
     "/assets/ReferenceProject-xjh-qHX5.css"
   ],
   "src/views/ReferenceProject.vue?vue&type=style&index=0&scoped=62127a7d&lang.css": [
-    "/assets/ReferenceProject-CExn7nTh.js",
+    "/assets/ReferenceProject-CjQ04DaZ.js",
     "/assets/ReferenceProject-xjh-qHX5.css"
   ],
   "src/views/Team.vue": [
-    "/assets/Team-CjCb35cE.js",
+    "/assets/Team-D0hMDeL8.js",
     "/assets/Team-DZI6_inz.css"
   ],
   "src/views/Team.vue?vue&type=script&setup=true&lang.ts": [
-    "/assets/Team-CjCb35cE.js",
+    "/assets/Team-D0hMDeL8.js",
     "/assets/Team-DZI6_inz.css"
   ],
   "src/views/Team.vue?vue&type=style&index=0&scoped=2a1cf55c&lang.css": [
-    "/assets/Team-CjCb35cE.js",
+    "/assets/Team-D0hMDeL8.js",
     "/assets/Team-DZI6_inz.css"
   ]
 }
