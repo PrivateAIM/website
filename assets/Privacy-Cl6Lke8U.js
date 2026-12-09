@@ -1,8 +1,8 @@
-import{B as e,D as t,E as n,G as r,H as i,I as a,L as o,O as s,R as c,S as l,St as u,W as d,X as f,c as p,g as m,nt as h,t as g,u as _,v,x as y,xt as b,y as x}from"./_plugin-vue_export-helper-D5KOZ6Nv.js";import{t as S}from"./PageHeader-BopgB3XH.js";import{n as C}from"./marked.esm-DkIC8d2Z.js";var w=`The website privateaim.de can generally be used without providing any personal data. It presents the joint project PrivateAIM, funded by the German Federal Ministry of Research, Technology and Space (BMFTR), and is operated by the Berlin Institute of Health at Charité.
+import{B as e,D as t,E as n,G as r,H as i,I as a,L as o,O as s,R as c,S as l,St as u,W as d,X as f,c as p,g as m,nt as h,t as g,u as _,v,x as y,xt as b,y as x}from"./_plugin-vue_export-helper-C05pNfFg.js";import{t as S}from"./PageHeader-BYvrfdcR.js";import{n as C}from"./marked.esm-DkIC8d2Z.js";var w=`The website privateaim.de can generally be used without providing any personal data. It presents the joint project PrivateAIM, funded by the German Federal Ministry of Research, Technology and Space (BMFTR), and is operated by the Applied and Translational Bioinformatics group at the University of Tübingen.
 
-Personal data is always processed in accordance with the General Data Protection Regulation (GDPR) and the state data protection regulations that apply to the Berlin Institute of Health. With this privacy policy, we inform you about the nature, scope and purpose of the personal data we collect, use and process. This privacy policy also informs data subjects of their rights.
+Personal data is always processed in accordance with the General Data Protection Regulation (GDPR) and the state data protection regulations of Baden-Württemberg (LDSG BW). With this privacy policy, we inform you about the nature, scope and purpose of the personal data we collect, use and process. This privacy policy also informs data subjects of their rights.
 
-As the controller, the Berlin Institute of Health has implemented numerous technical and organizational measures to ensure the most complete protection of personal data processed through this website. However, Internet-based data transmissions may in principle have security gaps, so absolute protection cannot be guaranteed. For this reason, every data subject is free to transmit personal data to us by alternative means, for example by telephone.
+The controller has implemented numerous technical and organizational measures to ensure the most complete protection of personal data processed through this website. However, Internet-based data transmissions may in principle have security gaps, so absolute protection cannot be guaranteed. For this reason, every data subject is free to transmit personal data to us by alternative means, for example by telephone.
 
 ---
 
@@ -36,23 +36,24 @@ This privacy policy is based on the terms used by the European legislator in ado
 
 ## 2. Name and address of the controller
 
-Berlin Institute of Health at Charité (BIH)  
-Translational research unit of Charité – Universitätsmedizin Berlin  
-Anna-Louisa-Karsch-Str. 2  
-10178 Berlin, Germany
+Prof. Dr. Oliver Kohlbacher  
+Applied and Translational Bioinformatics  
+University of Tübingen  
+Tübingen AI Research Building  
+Maria-von-Linden-Straße 6  
+72076 Tübingen, Germany
 
-E-mail: info@bih-charite.de  
-Phone: +49 30 450 543 049
+E-mail: oliver.kohlbacher@uni-tuebingen.de  
+Phone: +49 7071 29 70457
 
 ---
 
 ## 3. Name and address of the competent supervisory authority
 
-Berlin Commissioner for Data Protection and Freedom of Information (Berliner Beauftragte für Datenschutz und Informationsfreiheit)  
-Alt-Moabit 59-61  
-10555 Berlin, Germany  
-E-mail: mailbox@datenschutz-berlin.de  
-Phone: +49 30 13889-0
+State Commissioner for Data Protection and Freedom of Information Baden-Württemberg (Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg)  
+Heilbronner Straße 35  
+70191 Stuttgart, Germany  
+E-mail: poststelle@lfdi.bwl.de
 
 ---
 
@@ -60,11 +61,11 @@ Phone: +49 30 13889-0
 
 The data protection officer of the controller is:
 
-Data Protection Officer of Charité – Universitätsmedizin Berlin  
-Charitéplatz 1  
-10117 Berlin, Germany  
-Phone: +49 30 450 580 016  
-E-mail: datenschutzbeauftragte@charite.de
+Data Protection Officer of the University of Tübingen  
+Wilhelmstraße 5  
+72074 Tübingen, Germany  
+Phone: +49 7071 29-76480  
+E-mail: datenschutz@uni-tuebingen.de
 
 ---
 
@@ -78,7 +79,7 @@ This website is served via GitHub Pages, a service of GitHub Inc., 88 Colin P. K
 * the website from which the accessing system reaches our website (referrer),
 * the browser type and version and the operating system used.
 
-This data is needed to deliver the content of the website correctly and to ensure the continued operation and security of the website, in particular to defend against attacks. The Berlin Institute of Health does not draw any conclusions about the data subject from this data and has no access to the log files. The legal basis is Art. 6(1)(f) GDPR; our legitimate interest lies in providing the website securely and reliably.
+This data is needed to deliver the content of the website correctly and to ensure the continued operation and security of the website, in particular to defend against attacks. We do not draw any conclusions about the data subject from this data and have no access to the log files. The legal basis is Art. 6(1)(f) GDPR; our legitimate interest lies in providing the website securely and reliably.
 
 Data may be transferred to the USA. GitHub Inc. is certified under the EU-US Data Privacy Framework, on the basis of which the European Commission has found an adequate level of data protection. For more information, see the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -163,11 +164,11 @@ The data subject also has the right to know whether personal data has been trans
 
 **f) Right to data portability:** Every data subject has the right to receive the personal data concerning them, which was provided to a controller, in a structured, commonly used and machine-readable format, and to transmit this data to another controller, where the processing is based on consent pursuant to Art. 6(1)(a) GDPR or Art. 9(2)(a) GDPR or on a contract pursuant to Art. 6(1)(b) GDPR and the processing is carried out by automated means, unless the processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller.
 
-**g) Right to object:** Every data subject has the right to object, on grounds relating to their particular situation, at any time to processing of personal data concerning them which is based on Art. 6(1)(e) or (f) GDPR. In the event of an objection, the Berlin Institute of Health will no longer process the personal data unless we can demonstrate compelling legitimate grounds for the processing which override the interests, rights and freedoms of the data subject, or the processing serves the establishment, exercise or defense of legal claims.
+**g) Right to object:** Every data subject has the right to object, on grounds relating to their particular situation, at any time to processing of personal data concerning them which is based on Art. 6(1)(e) or (f) GDPR. In the event of an objection, we will no longer process the personal data unless we can demonstrate compelling legitimate grounds for the processing which override the interests, rights and freedoms of the data subject, or the processing serves the establishment, exercise or defense of legal claims.
 
 **h) Right to withdraw consent:** Every data subject has the right to withdraw consent to the processing of personal data at any time with effect for the future. You can withdraw your consent to Google Analytics directly in the cookie settings (section 11).
 
-**i) Right to lodge a complaint with a supervisory authority:** Every data subject has the right to lodge a complaint with a supervisory authority, in particular with the Berlin Commissioner for Data Protection and Freedom of Information named in section 3.
+**i) Right to lodge a complaint with a supervisory authority:** Every data subject has the right to lodge a complaint with a supervisory authority, in particular with the State Commissioner for Data Protection and Freedom of Information Baden-Württemberg named in section 3.
 
 ---
 
@@ -177,12 +178,12 @@ With the "Cookies" button at the bottom left of every page, you can reopen the c
 
 ---
 
-Last updated: November 2026
-`,T=`Eine Nutzung der Internetseite privateaim.de ist grundsätzlich ohne jede Angabe personenbezogener Daten möglich. Die Website stellt das vom Bundesministerium für Forschung, Technologie und Raumfahrt (BMFTR) geförderte Verbundprojekt PrivateAIM vor und wird vom Berliner Institut für Gesundheitsforschung in der Charité betrieben.
+Last updated: December 2026
+`,T=`Eine Nutzung der Internetseite privateaim.de ist grundsätzlich ohne jede Angabe personenbezogener Daten möglich. Die Website stellt das vom Bundesministerium für Forschung, Technologie und Raumfahrt (BMFTR) geförderte Verbundprojekt PrivateAIM vor und wird von der Arbeitsgruppe Angewandte und Translationale Bioinformatik an der Eberhard Karls Universität Tübingen betrieben.
 
-Die Verarbeitung personenbezogener Daten erfolgt stets im Einklang mit der Datenschutz-Grundverordnung (DS-GVO) und in Übereinstimmung mit den für das Berliner Institut für Gesundheitsforschung geltenden landesspezifischen Datenschutzbestimmungen. Mittels dieser Datenschutzerklärung möchten wir Sie über Art, Umfang und Zweck der von uns erhobenen, genutzten und verarbeiteten personenbezogenen Daten informieren. Zudem werden betroffene Personen mittels dieser Datenschutzerklärung über die ihnen zustehenden Rechte aufgeklärt.
+Die Verarbeitung personenbezogener Daten erfolgt stets im Einklang mit der Datenschutz-Grundverordnung (DS-GVO) und in Übereinstimmung mit den in Baden-Württemberg geltenden landesspezifischen Datenschutzbestimmungen (LDSG BW). Mittels dieser Datenschutzerklärung möchten wir Sie über Art, Umfang und Zweck der von uns erhobenen, genutzten und verarbeiteten personenbezogenen Daten informieren. Zudem werden betroffene Personen mittels dieser Datenschutzerklärung über die ihnen zustehenden Rechte aufgeklärt.
 
-Das Berliner Institut für Gesundheitsforschung hat als für die Verarbeitung Verantwortlicher zahlreiche technische und organisatorische Maßnahmen umgesetzt, um einen möglichst lückenlosen Schutz der über diese Internetseite verarbeiteten personenbezogenen Daten sicherzustellen. Dennoch können internetbasierte Datenübertragungen grundsätzlich Sicherheitslücken aufweisen, sodass ein absoluter Schutz nicht gewährleistet werden kann. Aus diesem Grund steht es jeder betroffenen Person frei, personenbezogene Daten auch auf alternativen Wegen, beispielsweise telefonisch, an uns zu übermitteln.
+Der für die Verarbeitung Verantwortliche hat zahlreiche technische und organisatorische Maßnahmen umgesetzt, um einen möglichst lückenlosen Schutz der über diese Internetseite verarbeiteten personenbezogenen Daten sicherzustellen. Dennoch können internetbasierte Datenübertragungen grundsätzlich Sicherheitslücken aufweisen, sodass ein absoluter Schutz nicht gewährleistet werden kann. Aus diesem Grund steht es jeder betroffenen Person frei, personenbezogene Daten auch auf alternativen Wegen, beispielsweise telefonisch, an uns zu übermitteln.
 
 ---
 
@@ -216,23 +217,24 @@ Diese Datenschutzerklärung beruht auf den Begrifflichkeiten, die durch den Euro
 
 ## 2. Name und Anschrift des Verantwortlichen
 
-Berliner Institut für Gesundheitsforschung in der Charité  
-Translationsforschungsbereich der Charité – Universitätsmedizin Berlin  
-Anna-Louisa-Karsch-Str. 2  
-10178 Berlin
+Prof. Dr. Oliver Kohlbacher  
+Angewandte und Translationale Bioinformatik  
+Eberhard Karls Universität Tübingen  
+Tübingen AI Research Building  
+Maria-von-Linden-Straße 6  
+72076 Tübingen
 
-E-Mail: info@bih-charite.de  
-Telefon: +49 30 450 543 049
+E-Mail: oliver.kohlbacher@uni-tuebingen.de  
+Telefon: +49 7071 29 70457
 
 ---
 
 ## 3. Name und Anschrift der zuständigen Aufsichtsbehörde
 
-Berliner Beauftragte für Datenschutz und Informationsfreiheit  
-Alt-Moabit 59-61  
-10555 Berlin  
-E-Mail: mailbox@datenschutz-berlin.de  
-Telefon: +49 30 13889-0
+Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg  
+Heilbronner Straße 35  
+70191 Stuttgart  
+E-Mail: poststelle@lfdi.bwl.de
 
 ---
 
@@ -240,11 +242,11 @@ Telefon: +49 30 13889-0
 
 Der Datenschutzbeauftragte des für die Verarbeitung Verantwortlichen ist:
 
-Datenschutzbeauftragte der Charité – Universitätsmedizin Berlin  
-Charitéplatz 1  
-10117 Berlin  
-Telefon: +49 30 450 580 016  
-E-Mail: datenschutzbeauftragte@charite.de
+Datenschutzbeauftragter der Universität Tübingen  
+Wilhelmstraße 5  
+72074 Tübingen  
+Telefon: +49 7071 29-76480  
+E-Mail: datenschutz@uni-tuebingen.de
 
 ---
 
@@ -258,7 +260,7 @@ Diese Website wird über GitHub Pages bereitgestellt, einen Dienst der GitHub In
 * die Internetseite, von welcher ein zugreifendes System auf unsere Website gelangt (sogenannter Referrer),
 * der verwendete Browsertyp und die Browserversion sowie das Betriebssystem.
 
-Diese Daten werden benötigt, um die Inhalte der Website korrekt auszuliefern und die dauerhafte Funktionsfähigkeit und Sicherheit der Website zu gewährleisten, insbesondere zur Abwehr von Angriffen. Das Berliner Institut für Gesundheitsforschung zieht aus diesen Daten keine Rückschlüsse auf die betroffene Person und hat keinen Zugriff auf die Logfiles. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DS-GVO; unser berechtigtes Interesse liegt in der sicheren und zuverlässigen Bereitstellung der Website.
+Diese Daten werden benötigt, um die Inhalte der Website korrekt auszuliefern und die dauerhafte Funktionsfähigkeit und Sicherheit der Website zu gewährleisten, insbesondere zur Abwehr von Angriffen. Wir ziehen aus diesen Daten keine Rückschlüsse auf die betroffene Person und haben keinen Zugriff auf die Logfiles. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DS-GVO; unser berechtigtes Interesse liegt in der sicheren und zuverlässigen Bereitstellung der Website.
 
 Dabei können Daten in die USA übermittelt werden. GitHub Inc. ist unter dem EU-US Data Privacy Framework zertifiziert, auf dessen Grundlage die Europäische Kommission ein angemessenes Datenschutzniveau festgestellt hat. Weitere Informationen finden Sie in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -343,11 +345,11 @@ Ferner steht der betroffenen Person ein Auskunftsrecht darüber zu, ob personenb
 
 **f) Recht auf Datenübertragbarkeit:** Jede betroffene Person hat das Recht, die sie betreffenden personenbezogenen Daten, welche durch die betroffene Person einem Verantwortlichen bereitgestellt wurden, in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten und diese Daten einem anderen Verantwortlichen zu übermitteln, sofern die Verarbeitung auf einer Einwilligung gemäß Art. 6 Abs. 1 lit. a DS-GVO oder Art. 9 Abs. 2 lit. a DS-GVO oder auf einem Vertrag gemäß Art. 6 Abs. 1 lit. b DS-GVO beruht und die Verarbeitung mithilfe automatisierter Verfahren erfolgt, sofern die Verarbeitung nicht für die Wahrnehmung einer Aufgabe erforderlich ist, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, welche dem Verantwortlichen übertragen wurde.
 
-**g) Recht auf Widerspruch:** Jede betroffene Person hat das Recht, aus Gründen, die sich aus ihrer besonderen Situation ergeben, jederzeit gegen die Verarbeitung sie betreffender personenbezogener Daten, die aufgrund von Art. 6 Abs. 1 lit. e oder f DS-GVO erfolgt, Widerspruch einzulegen. Das Berliner Institut für Gesundheitsforschung verarbeitet die personenbezogenen Daten im Falle des Widerspruchs nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die die Interessen, Rechte und Freiheiten der betroffenen Person überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.
+**g) Recht auf Widerspruch:** Jede betroffene Person hat das Recht, aus Gründen, die sich aus ihrer besonderen Situation ergeben, jederzeit gegen die Verarbeitung sie betreffender personenbezogener Daten, die aufgrund von Art. 6 Abs. 1 lit. e oder f DS-GVO erfolgt, Widerspruch einzulegen. Wir verarbeiten die personenbezogenen Daten im Falle des Widerspruchs nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die die Interessen, Rechte und Freiheiten der betroffenen Person überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.
 
 **h) Recht auf Widerruf einer datenschutzrechtlichen Einwilligung:** Jede betroffene Person hat das Recht, eine Einwilligung zur Verarbeitung personenbezogener Daten jederzeit mit Wirkung für die Zukunft zu widerrufen. Ihre Einwilligung in Google Analytics können Sie direkt über die Cookie-Einstellungen widerrufen (Abschnitt 11).
 
-**i) Recht auf Beschwerde bei einer Aufsichtsbehörde:** Jede betroffene Person hat das Recht, sich bei einer Aufsichtsbehörde zu beschweren, insbesondere bei der in Abschnitt 3 genannten Berliner Beauftragten für Datenschutz und Informationsfreiheit.
+**i) Recht auf Beschwerde bei einer Aufsichtsbehörde:** Jede betroffene Person hat das Recht, sich bei einer Aufsichtsbehörde zu beschweren, insbesondere bei dem in Abschnitt 3 genannten Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
 
 ---
 
@@ -357,5 +359,5 @@ Ferner steht der betroffenen Person ein Auskunftsrecht darüber zu, ob personenb
 
 ---
 
-Stand: November 2026
+Stand: Dezember 2026
 `,E={class:`legal-container`},D={class:`legal-content`},O={key:0,class:`language-notice`},k={class:`alert alert-info`},A={class:`privacy-layout`},j={class:`privacy-toc`,"aria-labelledby":`privacy-toc-heading`},M={id:`privacy-toc-heading`,class:`toc-heading`},N={class:`toc-list`},P=[`innerHTML`],F=g(s({__name:`Privacy`,setup(s){let g=p(),F=_(`privacy.title`);function I(e){return e.toLowerCase().replace(/ä/g,`ae`).replace(/ö/g,`oe`).replace(/ü/g,`ue`).replace(/ß/g,`ss`).replace(/[^a-z0-9]+/g,`-`).replace(/^-|-$/g,``)}let L=v(()=>{let e=[];return{html:new C({renderer:{heading({tokens:t,depth:n,text:r}){let i=I(r);return n===2&&e.push({id:i,text:r}),`<h${n} id="${i}">${this.parser.parseInline(t)}</h${n}>\n`}}}).parse(g.value===`de`?T:w,{async:!1}),sections:e}}),R=f(null),z=f(),B;function V(){B?.disconnect(),B=new IntersectionObserver(e=>{let t=e.filter(e=>e.isIntersecting);t.length>0&&(z.value=t[0]?.target.id)},{rootMargin:`-80px 0px -70% 0px`}),R.value?.querySelectorAll(`h2[id]`).forEach(e=>B?.observe(e))}return a(V),d(g,()=>requestAnimationFrame(V)),o(()=>B?.disconnect()),(a,o)=>{let s=i(`router-link`),d=i(`ITranslate`);return c(),l(`div`,E,[t(S,{title:h(F)},null,8,[`title`]),x(`div`,D,[h(g)===`en`?(c(),l(`div`,O,[x(`p`,k,[o[1]||=x(`strong`,null,`Note:`,-1),o[2]||=n(` This legal notice is in Germany not legally binding and has been created for your convenience only. We apologize for any inconveniences caused and refer to the `,-1),t(s,{to:`/de/privacy`},{default:r(()=>[...o[0]||=[n(` legally binding German version `,-1)]]),_:1}),o[3]||=n(` available on this site. `,-1)])])):y(``,!0),x(`div`,A,[x(`nav`,j,[x(`h2`,M,[t(d,{path:`privacy.contents`})]),x(`ol`,N,[(c(!0),l(m,null,e(L.value.sections,e=>(c(),l(`li`,{key:e.id},[t(s,{to:{hash:`#${e.id}`},class:b([`toc-link`,{active:z.value===e.id}]),"aria-current":z.value===e.id?`location`:void 0},{default:r(()=>[n(u(e.text),1)]),_:2},1032,[`to`,`class`,`aria-current`])]))),128))])]),x(`div`,{ref_key:`policyRef`,ref:R,class:`privacy-container`,innerHTML:L.value.html},null,8,P)])])])}}}),[[`__scopeId`,`data-v-25916e69`]]);export{F as default};
