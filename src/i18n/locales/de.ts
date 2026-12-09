@@ -284,30 +284,28 @@ export default defineLocale('de', [
     defineNamespace('imprint', [defineTranslations({
         title: 'Impressum',
         information: {
-            entity: 'Berliner Institut für Gesundheitsforschung in der Charité',
-            department: 'Translationsforschungsbereich der Charité – Universitätsmedizin Berlin',
-            address1: 'Anna-Louisa-Karsch-Str. 2',
-            address2: '10178 Berlin',
+            legalBasis: 'Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)',
+            entity: 'Prof. Dr. Oliver Kohlbacher',
+            department: 'Angewandte und Translationale Bioinformatik',
+            institution: 'Eberhard Karls Universität Tübingen',
+            building: 'Tübingen AI Research Building',
+            address1: 'Maria-von-Linden-Straße 6',
+            address2: '72076 Tübingen',
             contact: {
-                phone: 'Tel.',
-                fax: 'Fax',
+                title: 'Kontakt',
+                phone: 'Telefon',
                 email: 'E-Mail',
             },
         },
-        representation: { title: 'Vertretungsberechtigt' },
-        contact: {
-            title: 'Kontakt',
-            department: 'AG Medizininformatik',
-            institute: 'Berlin Institute of Health @Charité - Universitätsmedizin Berlin',
-            address1: 'Charitéplatz 1',
-            address2: '10117 Berlin',
-            email: 'E-Mail',
+        responsible: {
+            title: 'Inhaltlich verantwortlich',
+            text: 'Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV (Medienstaatsvertrag): Prof. Dr. Oliver Kohlbacher, Anschrift wie oben.',
         },
         disclaimer: {
             title: 'Haftungsausschluss',
             content: {
                 title: 'Haftung für Inhalte',
-                text: 'Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt.',
+                text: 'Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt.',
             },
             links: {
                 title: 'Haftung für Links',

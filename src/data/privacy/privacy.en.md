@@ -1,8 +1,8 @@
-The website privateaim.de can generally be used without providing any personal data. It presents the joint project PrivateAIM, funded by the German Federal Ministry of Research, Technology and Space (BMFTR), and is operated by the Berlin Institute of Health at Charité.
+The website privateaim.de can generally be used without providing any personal data. It presents the joint project PrivateAIM, funded by the German Federal Ministry of Research, Technology and Space (BMFTR), and is operated by the Applied and Translational Bioinformatics group at the University of Tübingen.
 
-Personal data is always processed in accordance with the General Data Protection Regulation (GDPR) and the state data protection regulations that apply to the Berlin Institute of Health. With this privacy policy, we inform you about the nature, scope and purpose of the personal data we collect, use and process. This privacy policy also informs data subjects of their rights.
+Personal data is always processed in accordance with the General Data Protection Regulation (GDPR) and the state data protection regulations of Baden-Württemberg (LDSG BW). With this privacy policy, we inform you about the nature, scope and purpose of the personal data we collect, use and process. This privacy policy also informs data subjects of their rights.
 
-As the controller, the Berlin Institute of Health has implemented numerous technical and organizational measures to ensure the most complete protection of personal data processed through this website. However, Internet-based data transmissions may in principle have security gaps, so absolute protection cannot be guaranteed. For this reason, every data subject is free to transmit personal data to us by alternative means, for example by telephone.
+The controller has implemented numerous technical and organizational measures to ensure the most complete protection of personal data processed through this website. However, Internet-based data transmissions may in principle have security gaps, so absolute protection cannot be guaranteed. For this reason, every data subject is free to transmit personal data to us by alternative means, for example by telephone.
 
 ---
 
@@ -36,23 +36,24 @@ This privacy policy is based on the terms used by the European legislator in ado
 
 ## 2. Name and address of the controller
 
-Berlin Institute of Health at Charité (BIH)  
-Translational research unit of Charité – Universitätsmedizin Berlin  
-Anna-Louisa-Karsch-Str. 2  
-10178 Berlin, Germany
+Prof. Dr. Oliver Kohlbacher  
+Applied and Translational Bioinformatics  
+University of Tübingen  
+Tübingen AI Research Building  
+Maria-von-Linden-Straße 6  
+72076 Tübingen, Germany
 
-E-mail: info@bih-charite.de  
-Phone: +49 30 450 543 049
+E-mail: oliver.kohlbacher@uni-tuebingen.de  
+Phone: +49 7071 29 70457
 
 ---
 
 ## 3. Name and address of the competent supervisory authority
 
-Berlin Commissioner for Data Protection and Freedom of Information (Berliner Beauftragte für Datenschutz und Informationsfreiheit)  
-Alt-Moabit 59-61  
-10555 Berlin, Germany  
-E-mail: mailbox@datenschutz-berlin.de  
-Phone: +49 30 13889-0
+State Commissioner for Data Protection and Freedom of Information Baden-Württemberg (Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg)  
+Heilbronner Straße 35  
+70191 Stuttgart, Germany  
+E-mail: poststelle@lfdi.bwl.de
 
 ---
 
@@ -60,11 +61,11 @@ Phone: +49 30 13889-0
 
 The data protection officer of the controller is:
 
-Data Protection Officer of Charité – Universitätsmedizin Berlin  
-Charitéplatz 1  
-10117 Berlin, Germany  
-Phone: +49 30 450 580 016  
-E-mail: datenschutzbeauftragte@charite.de
+Data Protection Officer of the University of Tübingen  
+Wilhelmstraße 5  
+72074 Tübingen, Germany  
+Phone: +49 7071 29-76480  
+E-mail: datenschutz@uni-tuebingen.de
 
 ---
 
@@ -78,7 +79,7 @@ This website is served via GitHub Pages, a service of GitHub Inc., 88 Colin P. K
 * the website from which the accessing system reaches our website (referrer),
 * the browser type and version and the operating system used.
 
-This data is needed to deliver the content of the website correctly and to ensure the continued operation and security of the website, in particular to defend against attacks. The Berlin Institute of Health does not draw any conclusions about the data subject from this data and has no access to the log files. The legal basis is Art. 6(1)(f) GDPR; our legitimate interest lies in providing the website securely and reliably.
+This data is needed to deliver the content of the website correctly and to ensure the continued operation and security of the website, in particular to defend against attacks. We do not draw any conclusions about the data subject from this data and have no access to the log files. The legal basis is Art. 6(1)(f) GDPR; our legitimate interest lies in providing the website securely and reliably.
 
 Data may be transferred to the USA. GitHub Inc. is certified under the EU-US Data Privacy Framework, on the basis of which the European Commission has found an adequate level of data protection. For more information, see the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -163,11 +164,11 @@ The data subject also has the right to know whether personal data has been trans
 
 **f) Right to data portability:** Every data subject has the right to receive the personal data concerning them, which was provided to a controller, in a structured, commonly used and machine-readable format, and to transmit this data to another controller, where the processing is based on consent pursuant to Art. 6(1)(a) GDPR or Art. 9(2)(a) GDPR or on a contract pursuant to Art. 6(1)(b) GDPR and the processing is carried out by automated means, unless the processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller.
 
-**g) Right to object:** Every data subject has the right to object, on grounds relating to their particular situation, at any time to processing of personal data concerning them which is based on Art. 6(1)(e) or (f) GDPR. In the event of an objection, the Berlin Institute of Health will no longer process the personal data unless we can demonstrate compelling legitimate grounds for the processing which override the interests, rights and freedoms of the data subject, or the processing serves the establishment, exercise or defense of legal claims.
+**g) Right to object:** Every data subject has the right to object, on grounds relating to their particular situation, at any time to processing of personal data concerning them which is based on Art. 6(1)(e) or (f) GDPR. In the event of an objection, we will no longer process the personal data unless we can demonstrate compelling legitimate grounds for the processing which override the interests, rights and freedoms of the data subject, or the processing serves the establishment, exercise or defense of legal claims.
 
 **h) Right to withdraw consent:** Every data subject has the right to withdraw consent to the processing of personal data at any time with effect for the future. You can withdraw your consent to Google Analytics directly in the cookie settings (section 11).
 
-**i) Right to lodge a complaint with a supervisory authority:** Every data subject has the right to lodge a complaint with a supervisory authority, in particular with the Berlin Commissioner for Data Protection and Freedom of Information named in section 3.
+**i) Right to lodge a complaint with a supervisory authority:** Every data subject has the right to lodge a complaint with a supervisory authority, in particular with the State Commissioner for Data Protection and Freedom of Information Baden-Württemberg named in section 3.
 
 ---
 
@@ -177,4 +178,4 @@ With the "Cookies" button at the bottom left of every page, you can reopen the c
 
 ---
 
-Last updated: November 2026
+Last updated: December 2026

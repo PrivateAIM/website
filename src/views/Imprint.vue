@@ -4,36 +4,39 @@
 
         <div class="legal-content">
             <section class="legal-section">
+                <p>
+                    <ITranslate path="imprint.information.legalBasis" />
+                </p>
                 <p class="address">
                     <b><ITranslate path="imprint.information.entity" /></b><br>
                     <ITranslate path="imprint.information.department" /><br>
+                    <ITranslate path="imprint.information.institution" /><br>
+                    <ITranslate path="imprint.information.building" /><br>
                     <ITranslate path="imprint.information.address1" /><br>
                     <ITranslate path="imprint.information.address2" />
                 </p>
+            </section>
 
+            <section class="legal-section">
+                <h2><ITranslate path="imprint.information.contact.title" /></h2>
                 <p>
-                    <ITranslate path="imprint.information.contact.phone" />: 030 450 543 049<br>
-                    <ITranslate path="imprint.information.contact.fax" />: 030 450 7543999<br>
-                    <ITranslate path="imprint.information.contact.email" />: info@bih-charite.de
+                    <ITranslate path="imprint.information.contact.phone" />: +49 7071 29 70457<br>
+                    <ITranslate path="imprint.information.contact.email" />:
+                    <a href="mailto:oliver.kohlbacher@uni-tuebingen.de">oliver.kohlbacher@uni-tuebingen.de</a>
                 </p>
             </section>
 
             <section class="legal-section">
-                <h2><ITranslate path="imprint.representation.title" /></h2>
+                <h2><ITranslate path="imprint.responsible.title" /></h2>
                 <p>
-                    Prof. Dr. Christopher H. Baum
+                    <ITranslate path="imprint.responsible.text" />
                 </p>
             </section>
 
             <section class="legal-section">
-                <h2><ITranslate path="imprint.contact.title" /></h2>
+                <h2><ITranslate path="imprint.disclaimer.links.title" /></h2>
                 <p>
-                    Prof. Dr. Fabian Prasser<br>
-                    <ITranslate path="imprint.contact.department" /><br>
-                    <ITranslate path="imprint.contact.institute" /><br>
-                    <ITranslate path="imprint.contact.address1" /><br>
-                    <ITranslate path="imprint.contact.address2" /><br>
-                    <ITranslate path="imprint.contact.email" />: fabian.prasser@bih-charite.de
+                    <ITranslate path="imprint.disclaimer.links.text" />
                 </p>
             </section>
         </div>
