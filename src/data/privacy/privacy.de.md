@@ -1,8 +1,8 @@
-Eine Nutzung der Internetseite privateaim.de ist grundsätzlich ohne jede Angabe personenbezogener Daten möglich. Die Website stellt das vom Bundesministerium für Forschung, Technologie und Raumfahrt (BMFTR) geförderte Verbundprojekt PrivateAIM vor und wird vom Berliner Institut für Gesundheitsforschung in der Charité betrieben.
+Eine Nutzung der Internetseite privateaim.de ist grundsätzlich ohne jede Angabe personenbezogener Daten möglich. Die Website stellt das vom Bundesministerium für Forschung, Technologie und Raumfahrt (BMFTR) geförderte Verbundprojekt PrivateAIM vor und wird von der Arbeitsgruppe Angewandte und Translationale Bioinformatik an der Eberhard Karls Universität Tübingen betrieben.
 
-Die Verarbeitung personenbezogener Daten erfolgt stets im Einklang mit der Datenschutz-Grundverordnung (DS-GVO) und in Übereinstimmung mit den für das Berliner Institut für Gesundheitsforschung geltenden landesspezifischen Datenschutzbestimmungen. Mittels dieser Datenschutzerklärung möchten wir Sie über Art, Umfang und Zweck der von uns erhobenen, genutzten und verarbeiteten personenbezogenen Daten informieren. Zudem werden betroffene Personen mittels dieser Datenschutzerklärung über die ihnen zustehenden Rechte aufgeklärt.
+Die Verarbeitung personenbezogener Daten erfolgt stets im Einklang mit der Datenschutz-Grundverordnung (DS-GVO) und in Übereinstimmung mit den in Baden-Württemberg geltenden landesspezifischen Datenschutzbestimmungen (LDSG BW). Mittels dieser Datenschutzerklärung möchten wir Sie über Art, Umfang und Zweck der von uns erhobenen, genutzten und verarbeiteten personenbezogenen Daten informieren. Zudem werden betroffene Personen mittels dieser Datenschutzerklärung über die ihnen zustehenden Rechte aufgeklärt.
 
-Das Berliner Institut für Gesundheitsforschung hat als für die Verarbeitung Verantwortlicher zahlreiche technische und organisatorische Maßnahmen umgesetzt, um einen möglichst lückenlosen Schutz der über diese Internetseite verarbeiteten personenbezogenen Daten sicherzustellen. Dennoch können internetbasierte Datenübertragungen grundsätzlich Sicherheitslücken aufweisen, sodass ein absoluter Schutz nicht gewährleistet werden kann. Aus diesem Grund steht es jeder betroffenen Person frei, personenbezogene Daten auch auf alternativen Wegen, beispielsweise telefonisch, an uns zu übermitteln.
+Der für die Verarbeitung Verantwortliche hat zahlreiche technische und organisatorische Maßnahmen umgesetzt, um einen möglichst lückenlosen Schutz der über diese Internetseite verarbeiteten personenbezogenen Daten sicherzustellen. Dennoch können internetbasierte Datenübertragungen grundsätzlich Sicherheitslücken aufweisen, sodass ein absoluter Schutz nicht gewährleistet werden kann. Aus diesem Grund steht es jeder betroffenen Person frei, personenbezogene Daten auch auf alternativen Wegen, beispielsweise telefonisch, an uns zu übermitteln.
 
 ---
 
@@ -36,23 +36,24 @@ Diese Datenschutzerklärung beruht auf den Begrifflichkeiten, die durch den Euro
 
 ## 2. Name und Anschrift des Verantwortlichen
 
-Berliner Institut für Gesundheitsforschung in der Charité  
-Translationsforschungsbereich der Charité – Universitätsmedizin Berlin  
-Anna-Louisa-Karsch-Str. 2  
-10178 Berlin
+Prof. Dr. Oliver Kohlbacher  
+Angewandte und Translationale Bioinformatik  
+Eberhard Karls Universität Tübingen  
+Tübingen AI Research Building  
+Maria-von-Linden-Straße 6  
+72076 Tübingen
 
-E-Mail: info@bih-charite.de  
-Telefon: +49 30 450 543 049
+E-Mail: oliver.kohlbacher@uni-tuebingen.de  
+Telefon: +49 7071 29 70457
 
 ---
 
 ## 3. Name und Anschrift der zuständigen Aufsichtsbehörde
 
-Berliner Beauftragte für Datenschutz und Informationsfreiheit  
-Alt-Moabit 59-61  
-10555 Berlin  
-E-Mail: mailbox@datenschutz-berlin.de  
-Telefon: +49 30 13889-0
+Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg  
+Heilbronner Straße 35  
+70191 Stuttgart  
+E-Mail: poststelle@lfdi.bwl.de
 
 ---
 
@@ -60,11 +61,11 @@ Telefon: +49 30 13889-0
 
 Der Datenschutzbeauftragte des für die Verarbeitung Verantwortlichen ist:
 
-Datenschutzbeauftragte der Charité – Universitätsmedizin Berlin  
-Charitéplatz 1  
-10117 Berlin  
-Telefon: +49 30 450 580 016  
-E-Mail: datenschutzbeauftragte@charite.de
+Datenschutzbeauftragter der Universität Tübingen  
+Wilhelmstraße 5  
+72074 Tübingen  
+Telefon: +49 7071 29-76480  
+E-Mail: datenschutz@uni-tuebingen.de
 
 ---
 
@@ -78,7 +79,7 @@ Diese Website wird über GitHub Pages bereitgestellt, einen Dienst der GitHub In
 * die Internetseite, von welcher ein zugreifendes System auf unsere Website gelangt (sogenannter Referrer),
 * der verwendete Browsertyp und die Browserversion sowie das Betriebssystem.
 
-Diese Daten werden benötigt, um die Inhalte der Website korrekt auszuliefern und die dauerhafte Funktionsfähigkeit und Sicherheit der Website zu gewährleisten, insbesondere zur Abwehr von Angriffen. Das Berliner Institut für Gesundheitsforschung zieht aus diesen Daten keine Rückschlüsse auf die betroffene Person und hat keinen Zugriff auf die Logfiles. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DS-GVO; unser berechtigtes Interesse liegt in der sicheren und zuverlässigen Bereitstellung der Website.
+Diese Daten werden benötigt, um die Inhalte der Website korrekt auszuliefern und die dauerhafte Funktionsfähigkeit und Sicherheit der Website zu gewährleisten, insbesondere zur Abwehr von Angriffen. Wir ziehen aus diesen Daten keine Rückschlüsse auf die betroffene Person und haben keinen Zugriff auf die Logfiles. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DS-GVO; unser berechtigtes Interesse liegt in der sicheren und zuverlässigen Bereitstellung der Website.
 
 Dabei können Daten in die USA übermittelt werden. GitHub Inc. ist unter dem EU-US Data Privacy Framework zertifiziert, auf dessen Grundlage die Europäische Kommission ein angemessenes Datenschutzniveau festgestellt hat. Weitere Informationen finden Sie in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -163,11 +164,11 @@ Ferner steht der betroffenen Person ein Auskunftsrecht darüber zu, ob personenb
 
 **f) Recht auf Datenübertragbarkeit:** Jede betroffene Person hat das Recht, die sie betreffenden personenbezogenen Daten, welche durch die betroffene Person einem Verantwortlichen bereitgestellt wurden, in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten und diese Daten einem anderen Verantwortlichen zu übermitteln, sofern die Verarbeitung auf einer Einwilligung gemäß Art. 6 Abs. 1 lit. a DS-GVO oder Art. 9 Abs. 2 lit. a DS-GVO oder auf einem Vertrag gemäß Art. 6 Abs. 1 lit. b DS-GVO beruht und die Verarbeitung mithilfe automatisierter Verfahren erfolgt, sofern die Verarbeitung nicht für die Wahrnehmung einer Aufgabe erforderlich ist, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, welche dem Verantwortlichen übertragen wurde.
 
-**g) Recht auf Widerspruch:** Jede betroffene Person hat das Recht, aus Gründen, die sich aus ihrer besonderen Situation ergeben, jederzeit gegen die Verarbeitung sie betreffender personenbezogener Daten, die aufgrund von Art. 6 Abs. 1 lit. e oder f DS-GVO erfolgt, Widerspruch einzulegen. Das Berliner Institut für Gesundheitsforschung verarbeitet die personenbezogenen Daten im Falle des Widerspruchs nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die die Interessen, Rechte und Freiheiten der betroffenen Person überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.
+**g) Recht auf Widerspruch:** Jede betroffene Person hat das Recht, aus Gründen, die sich aus ihrer besonderen Situation ergeben, jederzeit gegen die Verarbeitung sie betreffender personenbezogener Daten, die aufgrund von Art. 6 Abs. 1 lit. e oder f DS-GVO erfolgt, Widerspruch einzulegen. Wir verarbeiten die personenbezogenen Daten im Falle des Widerspruchs nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die die Interessen, Rechte und Freiheiten der betroffenen Person überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.
 
 **h) Recht auf Widerruf einer datenschutzrechtlichen Einwilligung:** Jede betroffene Person hat das Recht, eine Einwilligung zur Verarbeitung personenbezogener Daten jederzeit mit Wirkung für die Zukunft zu widerrufen. Ihre Einwilligung in Google Analytics können Sie direkt über die Cookie-Einstellungen widerrufen (Abschnitt 11).
 
-**i) Recht auf Beschwerde bei einer Aufsichtsbehörde:** Jede betroffene Person hat das Recht, sich bei einer Aufsichtsbehörde zu beschweren, insbesondere bei der in Abschnitt 3 genannten Berliner Beauftragten für Datenschutz und Informationsfreiheit.
+**i) Recht auf Beschwerde bei einer Aufsichtsbehörde:** Jede betroffene Person hat das Recht, sich bei einer Aufsichtsbehörde zu beschweren, insbesondere bei dem in Abschnitt 3 genannten Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
 
 ---
 
@@ -177,4 +178,4 @@ Ferner steht der betroffenen Person ein Auskunftsrecht darüber zu, ob personenb
 
 ---
 
-Stand: November 2026
+Stand: Dezember 2026

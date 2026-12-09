@@ -290,30 +290,28 @@ export default defineLocale('en', [
     defineNamespace('imprint', [defineTranslations({
         title: 'Imprint',
         information: {
-            entity: 'Berlin Institute of Health @Charité (BIH)',
-            department: 'Translational Research Unit of the Charité - Universitätsmedizin Berlin',
-            address1: 'Anna-Louisa-Karsch-Str. 2',
-            address2: '10178 Berlin',
+            legalBasis: 'Information pursuant to § 5 DDG (Digitale-Dienste-Gesetz)',
+            entity: 'Prof. Dr. Oliver Kohlbacher',
+            department: 'Applied and Translational Bioinformatics',
+            institution: 'University of Tübingen',
+            building: 'Tübingen AI Research Building',
+            address1: 'Maria-von-Linden-Straße 6',
+            address2: '72076 Tübingen, Germany',
             contact: {
-                phone: 'Tel.',
-                fax: 'Fax',
+                title: 'Contact',
+                phone: 'Phone',
                 email: 'Email',
             },
         },
-        representation: { title: 'Authorized representative' },
-        contact: {
-            title: 'Contact',
-            department: 'AG Medizininformatik',
-            institute: 'Berlin Institute of Health @Charité - Universitätsmedizin Berlin',
-            address1: 'Charitéplatz 1',
-            address2: '10117 Berlin',
-            email: 'E-Mail',
+        responsible: {
+            title: 'Responsible for content',
+            text: 'Responsible for the content pursuant to § 18 (2) MStV (Medienstaatsvertrag): Prof. Dr. Oliver Kohlbacher, address as above.',
         },
         disclaimer: {
             title: 'Disclaimer',
             content: {
                 title: 'Accountability for content',
-                text: "The contents of our pages have been created with the utmost care. However, we cannot guarantee the contents' accuracy, completeness or topicality. According to statutory provisions, we are furthermore responsible for our own content on these web pages. In this matter, please note that we are not obliged to monitor the transmitted or saved information of third parties, or investigate circumstances pointing to illegal activity. Our obligations to remove or block the use of information under generally applicable laws remain unaffected by this as per §§ 8 to 10 of the Telemedia Act (TMG).",
+                text: "The contents of our pages have been created with the utmost care. However, we cannot guarantee the contents' accuracy, completeness or topicality. According to statutory provisions, we are furthermore responsible for our own content on these web pages. In this matter, please note that we are not obliged to monitor the transmitted or saved information of third parties, or investigate circumstances pointing to illegal activity. Our obligations to remove or block the use of information under generally applicable laws remain unaffected by this as per §§ 8 to 10 of the Digital Services Act (DDG).",
             },
             links: {
                 title: 'Accountability for links',
