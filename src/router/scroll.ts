@@ -1,5 +1,4 @@
-import type { RouteLocationNormalized } from 'vue-router';
-import type { ScrollRestorationSessionEntry } from 'vue-router/experimental';
+import type { ScrollRestorationContext, ScrollRestorationSessionEntry } from 'vue-router/experimental';
 
 /** Height of the sticky header: anchors scroll to just below it. */
 const HEADER_OFFSET = 80;
@@ -21,7 +20,7 @@ export function scrollToHash(hash: string): boolean {
  * Restore for the ScrollRestoration plugin: back/forward returns to the saved
  * position, a link with a hash goes to its anchor, any other link to the top.
  */
-export function restoreScroll(entry: ScrollRestorationSessionEntry | null | undefined, to: RouteLocationNormalized) {
+export function restoreScroll(entry: ScrollRestorationSessionEntry | null | undefined, { to }: ScrollRestorationContext) {
     if (entry?.default) {
         window.scrollTo(entry.default);
 
